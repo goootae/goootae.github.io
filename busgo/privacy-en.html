@@ -47,10 +47,11 @@ footer{margin-top:2.8rem;padding-top:1.2rem;border-top:1px solid var(--line);col
 <strong>At a glance</strong>
 <ul>
 <li>The game never asks for your name, email address or phone number. There is no sign-up and no login.</li>
-<li>Coins, progress and settings are stored on your phone and never sent to the developer. The developer has no server. They may be included in your phone’s Google backup.</li>
+<li>Coins, progress and settings are stored on your phone and not sent to the developer as such (for the play statistics, see below). The developer has no server. They may be included in your phone’s Google backup.</li>
 <li>Rewarded ads are shown by Google AdMob. For these ads, Google itself collects information such as the advertising ID.</li>
 <li>You can delete or reset the advertising ID in your phone’s settings.</li>
-<li>The developer receives personal information only when you email a question.</li>
+<li>To make the game better, it sends play statistics (which levels you start, win or get stuck on, how you use helpers and bus stops, and so on) to Google Analytics for Firebase. They carry no name, email address or advertising ID, only a random app ID. You can switch them off at any time in the game’s Settings &gt; Play statistics. They are not sent in the European Economic Area (the EU, Iceland, Liechtenstein and Norway), the United Kingdom, Switzerland, Brazil, Türkiye, Indonesia, Vietnam, Russia or India (section 1).</li>
+<li>The only personal information the developer receives is the email you send and the play statistics above.</li>
 </ul>
 </section>
 
@@ -73,8 +74,8 @@ footer{margin-top:2.8rem;padding-top:1.2rem;border-top:1px solid var(--line);col
 </nav>
 
 <h2 id="items">1. Personal information processed, purposes and retention</h2>
-<p>The developer receives no personal information through the game. There is no account or login, and no server run by the developer. No analytics tools or push notifications have been added. The game does not use the location, contacts, photos and files, camera or microphone permissions.</p>
-<p>The developer receives personal information only when you email a question.</p>
+<p>The game has no account or login, and there is no server run by the developer. No push notifications have been added. The game does not use the location, contacts, photos and files, camera or microphone permissions.</p>
+<p>The developer receives personal information when you email a question, and through the play statistics.</p>
 
 <h3>When you email a question</h3>
 <dl>
@@ -86,6 +87,34 @@ footer{margin-top:2.8rem;padding-top:1.2rem;border-top:1px solid var(--line);col
 <dd>Kept for 1 year from the day the answer is completed, then deleted without delay. If you ask for deletion, it is deleted at once.</dd>
 </dl>
 
+<h3>Play statistics</h3>
+<p>To see which levels are too hard, where players stop, and how helpers, bus stops and ads are used, so that the game can be improved, the game sends play statistics to Google Analytics for Firebase. Google LLC processes them on the developer’s behalf (section 4).</p>
+<dl>
+<dt>What is sent</dt>
+<dd>
+<ul>
+<li>An app instance ID and a Firebase installation ID: random identifiers created when the app is installed.</li>
+<li>Game events: a level started, won, stuck (every stop full) or restarted; the time spent on the level; the share of passengers on board; how often and how helpers and striped bus stops were used (free, coins or an ad); how rewarded ads ended; the first time a level is cleared.</li>
+<li>Your level band (in tens of levels) and the kind of build (whether it is a test build).</li>
+<li>Events Firebase records itself: first open, sessions, engagement time, app updates and removal, operating system updates, app data being cleared.</li>
+<li>The install source: source, medium and campaign from the Google Play install referrer.</li>
+<li>Device model, operating system version, language, app version, and the country and region Google estimates from your IP address (the IP address itself is not stored).</li>
+</ul>
+</dd>
+<dt>What is not sent</dt>
+<dd>Your name, email address, advertising ID or any account ID. The developer never uses the statistics for advertising. So that Google does not use them for its own purposes or for ads, the developer has turned off Google Analytics’ data sharing settings, Google signals, ads personalisation and every link to advertising products (such as AdMob).</dd>
+<dt>How</dt>
+<dd>The Firebase SDK collects the events while you play and sends them about once an hour, encrypted (TLS), to Google’s servers.</dd>
+<dt>Where they are not sent</dt>
+<dd>They are not sent in the European Economic Area (the EU, Iceland, Liechtenstein and Norway), the United Kingdom, Switzerland, Brazil, Türkiye, Indonesia, Vietnam, Russia or India. The game checks the country codes of the phone’s mobile network, SIM and region setting on the phone, and sends nothing if any one of them is one of these countries. Once the ads have started, if Google’s ad consent tool says that Europe’s rules apply, the game stops sending from then on and deletes the statistics left on the phone. Nothing is sent from Google’s test devices (Play’s pre-launch tests) either. The country codes used for this never leave the phone.</dd>
+<dt>Legal basis</dt>
+<dd>The developer’s legitimate interest (Personal Information Protection Act of Korea, Article 15(1)(6)): the statistics carry no name or advertising ID, only random IDs, are never used for ads, and can be switched off at any time.</dd>
+<dt>Retention</dt>
+<dd>14 months from when they are collected; then they are deleted automatically (section 5).</dd>
+<dt>How to switch them off</dt>
+<dd>Switch off Settings &gt; Play statistics in the game. Sending stops at once, the statistics kept on your phone are deleted and the app instance ID is reset, so if you switch them on again you start under a new ID. The Firebase installation ID stays until you clear the app’s data or uninstall it. You can play the game just the same with them off.</dd>
+</dl>
+
 <h3>What the developer sees in Google Play and AdMob</h3>
 <p>What the developer sees in Google Play Console and AdMob is statistics, such as install counts, error reports and ad impressions. These statistics do not show who plays the game.</p>
 <p>Reviews left on Google Play are public posts on Google Play. The developer can read and reply to them in Play Console.</p>
@@ -95,7 +124,7 @@ footer{margin-top:2.8rem;padding-top:1.2rem;border-top:1px solid var(--line);col
 <p>GitHub says that it logs and stores visitors’ IP addresses for security purposes (<a href="https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages">GitHub documentation</a>). The developer does not receive these logs.</p>
 
 <h2 id="device">2. Game data stored on your phone</h2>
-<p>Coins, level progress, helper and bus-stop records, and the sound effects, music, vibration and language settings are stored in the app’s storage on your phone. This data is never sent to the developer. The developer can neither see nor delete it.</p>
+<p>Coins, level progress, helper and bus-stop records, and the sound effects, music, vibration, language and play statistics settings are stored in the app’s storage on your phone. This data is not sent to the developer as such (for the play statistics, see section 1). The developer can neither see nor delete it.</p>
 
 <h3>Android backup</h3>
 <p>If Google backup is turned on for your phone, Android may include this game data in your Google account’s backup. The backup is stored in a private area of Google Drive. So when you reinstall the app, or set up a new phone with the same Google account, your progress may come back.</p>
@@ -157,19 +186,40 @@ In <a href="https://myadcenter.google.com/">My Ad Center</a> you can see and cha
 </dd>
 </dl>
 <p>To learn how Google uses this information, see <a href="https://policies.google.com/technologies/partner-sites?hl=en">How Google uses information from sites or apps that use our services</a> and the <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a>.</p>
+<p>The play statistics (section 1) are Google making the developer’s own statistics on the developer’s behalf, so they are described apart from this section. While they are on, how rewarded ads ended is recorded in them too.</p>
 
 <h2 id="provide">4. Provision to third parties and outsourcing</h2>
-<p>The developer does not provide the personal information it receives to any other person or company. The developer has not entrusted (outsourced) the processing of personal information to any company either.</p>
+<p>The developer does not provide the personal information it receives to any other person or company, and does not sell it. The collection, storage and analysis of the play statistics is entrusted (outsourced) to Google LLC (Google Analytics for Firebase), under the Google Ads Data Processing Terms. Google’s own subprocessors are listed in the <a href="https://business.safety.google/adssubprocessors/">list of subprocessors for Google’s advertising and measurement services</a>.</p>
 <p>However, the information received is stored in the services the developer uses, listed below. The servers of these services may be outside Korea.</p>
 <ul>
 <li>Question emails: the email service the developer uses (Gmail, Google LLC, United States)</li>
+<li>Play statistics: Google Analytics for Firebase (Google LLC, United States)</li>
 </ul>
 <p>The information that Google’s advertising tool in the app collects directly is not provided by the developer. It is described separately in section 3, “Third-party collection of behavioral information”.</p>
+
+<h3>Transfer of the play statistics abroad</h3>
+<dl>
+<dt>What is transferred</dt>
+<dd>All the play statistics described in section 1</dd>
+<dt>Countries</dt>
+<dd>The United States and the other countries where Google has data centers (<a href="https://www.google.com/about/datacenters/locations/">Google data center locations</a>), and the countries of Google Analytics for Firebase’s subprocessors (<a href="https://business.safety.google/adssubprocessors/">list of subprocessors</a>)</dd>
+<dt>When and how</dt>
+<dd>About once an hour while you play, encrypted (TLS), to Google’s servers; never from the countries listed in section 1.</dd>
+<dt>Recipient</dt>
+<dd>Google LLC (1600 Amphitheatre Parkway, Mountain View, CA 94043, USA). Its domestic representative in Korea: Google Korea LLC <span lang="ko">(구글코리아 유한회사)</span>, +82-2-722-7778, data-access-requests@google.com</dd>
+<dt>Purpose and retention</dt>
+<dd>The purposes of the play statistics in section 1; 14 months from collection</dd>
+<dt>Legal basis</dt>
+<dd>Personal Information Protection Act of Korea, Article 28-8(1)(3)(a): processing and storage abroad entrusted to carry out the contract, disclosed in this policy</dd>
+<dt>How to refuse, and what happens</dt>
+<dd>Switch off Settings &gt; Play statistics in the game, and the transfer stops (section 1). You can play the game just the same.</dd>
+</dl>
 
 <h2 id="destroy">5. How personal information is destroyed</h2>
 <ul>
 <li>When the retention period ends or the purpose is achieved, the information is deleted without delay.</li>
 <li>Question emails are deleted from the mailbox, and the trash is emptied so that they cannot be seen again.</li>
+<li>The play statistics are deleted by Google Analytics’ monthly automatic deletion once 14 months have passed since they were collected (so within about 15 months). If you ask for deletion with your analytics ID (section 7), they are deleted in Google Analytics; it takes up to 63 days until they are fully gone from Google’s systems. Totals that cannot identify anyone (such as players per level per day) may remain.</li>
 <li>No personal information has to be kept under other laws.</li>
 </ul>
 
@@ -177,6 +227,7 @@ In <a href="https://myadcenter.google.com/">My Ad Center</a> you can see and cha
 <p>Board &amp; Go! is not made for children. On Google Play it is also registered for ages 13 and over. The developer does not knowingly receive personal information from children under 14.</p>
 <ul>
 <li>Ads are set to show only content suitable for all ages.</li>
+<li>The play statistics do not record age and are never used for ads. A parent or guardian can switch off Settings &gt; Play statistics on the child’s phone. To delete statistics already sent, copy Settings &gt; Analytics ID before switching them off and email it (section 7).</li>
 <li>A parent or guardian (legal representative) can delete the advertising ID or the game data on the child’s phone (sections 2 and 3).</li>
 <li>A parent or guardian can email <a href="mailto:gutaehun595@gmail.com">gutaehun595@gmail.com</a> to check or delete emails the child has sent. Children under 14 should send questions together with a parent or guardian.</li>
 </ul>
@@ -191,25 +242,28 @@ In <a href="https://myadcenter.google.com/">My Ad Center</a> you can see and cha
 <dl>
 <dt>How to ask</dt>
 <dd>Email <a href="mailto:gutaehun595@gmail.com">gutaehun595@gmail.com</a>. Sending from the address you used for your question makes it easy to confirm that it is you.</dd>
+<dt>Play statistics</dt>
+<dd>The play statistics are kept under a random ID, with no name. To see or delete them, tap Settings &gt; Analytics ID in the game to copy your ID and paste it into your email. The developer then looks up or deletes that ID’s statistics in Google Analytics. Switching off Settings &gt; Play statistics changes the ID, so if you want them deleted, copy it before you switch them off.</dd>
 <dt>Representatives</dt>
 <dd>A legal representative or a person you have authorized may also ask. In that case, please include proof such as a letter of authorization.</dd>
 <dt>Answer</dt>
 <dd>You will get the result within 10 days from the day the request is received. If the developer holds no information about you, you will be told so.</dd>
 <dt>Information the developer cannot handle</dt>
-<dd>The developer can neither see nor delete the game data on your phone or the information Google collects. Manage them yourself as described in sections 2 and 3, or ask Google as explained in the Google Privacy Policy.</dd>
+<dd>The developer can neither see nor delete the game data on your phone or the information Google collects for ads. Manage them yourself as described in sections 2 and 3, or ask Google as explained in the Google Privacy Policy.</dd>
 </dl>
 
 <h2 id="safety">8. Security measures</h2>
 <ul>
 <li>The developer runs no server or database that collects personal information.</li>
 <li>Question emails are kept only in an email account protected by two-step verification, and only the developer opens them.</li>
+<li>The Google Analytics account is protected by two-step verification too, and only the developer can sign in to it. The play statistics carry no name, email address or advertising ID.</li>
 <li>Question emails are not moved elsewhere or shown to anyone else.</li>
 <li>This website has no cookies, scripts, visitor analytics or ads.</li>
-<li>Google says the information its advertising tool collects is encrypted while it is sent (TLS).</li>
+<li>The advertising tool and the Firebase SDK send their information encrypted (TLS).</li>
 </ul>
 
 <h2 id="auto">9. Automatic collection tools (cookies and similar)</h2>
-<p>The developer does not use cookies in the game or on this website. Google’s advertising tool (SDK) in the game collects information automatically. What it collects, and how to refuse it, are described in section 3.</p>
+<p>The developer does not use cookies in the game or on this website. The Firebase SDK (Google Analytics) in the game, for the play statistics, stores an app instance ID and a Firebase installation ID on your phone and collects game events to send (section 1). It is set up never to collect the advertising ID, and it stops when you switch off Settings &gt; Play statistics. Google’s advertising tool (SDK) in the game also collects information automatically. What it collects, and how to refuse it, are described in section 3.</p>
 
 <h2 id="officer">10. Privacy officer</h2>
 <dl>
