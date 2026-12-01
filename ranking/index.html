@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sumigo 순위 규칙 · Leaderboard Rules</title>
+<meta name="description" content="Sumigo 순위 규칙 (Leaderboard Rules)">
+<style>
+  :root { --paper: #fbf8f1; --ink: #222a36; --muted: #5b6474; --line: #e3dbcb; --accent: #b8901f; --box: #f2ecdf; --fill: #ffe39a; }
+  @media (prefers-color-scheme: dark) {
+    :root { --paper: #171c26; --ink: #eef0f3; --muted: #aab2bf; --line: #333b49; --accent: #e9c46a; --box: #212836; --fill: #6b5617; }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-padding-top: 72px; }
+  body { margin: 0; background: var(--paper); color: var(--ink);
+         font: 16px/1.7 system-ui, -apple-system, "Segoe UI", Roboto, "Apple SD Gothic Neo", "Noto Sans KR", "Noto Sans", sans-serif;
+         word-break: keep-all; overflow-wrap: anywhere; }
+  header { position: sticky; top: 0; background: var(--paper); border-bottom: 1px solid var(--line); z-index: 1; }
+  header div { max-width: 760px; margin: 0 auto; padding: 10px 16px; display: flex; gap: 8px; align-items: center; }
+  header strong { margin-right: auto; font-size: 15px; }
+  header a { color: var(--ink); text-decoration: none; padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; font-size: 14px; }
+  header a[aria-current="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 80px; }
+  h1 { font-size: 28px; line-height: 1.3; margin: 8px 0 4px; }
+  h2 { font-size: 19px; margin: 40px 0 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+  h3 { font-size: 16px; margin: 24px 0 6px; }
+  .meta { color: var(--muted); font-size: 14px; margin: 0 0 20px; }
+  .box { background: var(--box); border-radius: 12px; padding: 14px 18px; margin: 16px 0; }
+  .box ul { margin: 6px 0 0; padding-left: 20px; }
+  .box p { margin: 6px 0 0; }
+  a { color: inherit; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  mark.fill { background: var(--fill); color: inherit; padding: 0 3px; border-radius: 3px; }
+  article + article { margin-top: 64px; }
+  .js article + article { margin-top: 0; }
+  .js article.hidden { display: none; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <strong>Sumigo</strong>
+    <a href="#ko" data-lang="ko" lang="ko">한국어</a>
+    <a href="#en" data-lang="en" lang="en">English</a>
+  </div>
+</header>
+<main>
+
+<!-- ============================================================== 한국어 ============================================================== -->
+<article id="ko" lang="ko">
+<h1>Sumigo 순위 규칙</h1>
+<p class="meta">시행일: 2026년 12월 8일 · 운영자: TaeHoon Goo</p>
+
+<p>이 규칙은 모바일 게임 "Sumigo(스미고)"(이하 "게임")의 순위표를 보거나 순위표에 참여하는 분께 적용됩니다. 순위표에 참여하려면 게임의 참여 카드에서 이 규칙에 동의해야 합니다. 순위표를 위해 처리하는 개인정보는 <a href="../privacy/#ko">개인정보 처리방침</a>에 따로 적었습니다. 한국어 버전과 <a href="#en">영어 버전</a>의 내용은 같습니다.</p>
+
+<div class="box">
+<strong>요약</strong>
+<ul>
+  <li>순위표는 원하는 사람만 참여하는 무료 기능입니다. 만 14세 이상만 참여할 수 있고, 참여하지 않아도 게임은 그대로입니다.</li>
+  <li>참여하면 닉네임, 국기, 깬 레벨 수와 순위가 전 세계 이용자에게 보입니다.</li>
+  <li>욕설, 혐오, 성적인 말, 사칭, 개인정보가 담긴 닉네임은 쓸 수 없습니다. 누구나 신고할 수 있고, 운영자가 확인해 숨기거나 지웁니다.</li>
+  <li>게임에서 언제든 나갈 수 있고, 나가면 기록이 지워집니다.</li>
+</ul>
+</div>
+
+<h2>1. 순위표</h2>
+<ul>
+  <li>순위표는 깬 레벨 수로 순서를 매깁니다. 깬 레벨 수가 같은 사람은 순위 번호가 같고(예: 1위, 2위, 2위, 4위), 그 레벨에 먼저 도달한 사람이 위에 보입니다.</li>
+  <li>상위 10명과 내 순위를 보여 주며, 내 순위를 누르면 내 앞뒤의 이용자를 보여 줍니다.</li>
+  <li>상위 10명은 1~2분쯤 늦게, 내 순위 번호는 참여한 사람이 많을수록 몇 시간까지 늦게 반영될 수 있습니다.</li>
+  <li>순위표에는 상품이나 보상이 없고, 순위와 레벨은 돈이나 아이템으로 바꿀 수 없습니다.</li>
+  <li>순위표는 유럽경제지역(EU 회원국, 아이슬란드, 리히텐슈타인, 노르웨이), 영국, 스위스, 브라질, 튀르키예, 인도네시아, 베트남, 러시아, 인도에서는 나오지 않습니다. 게임이 휴대폰의 국가 코드로 판단하므로 여행하거나 유심을 바꾸면 나오거나 사라질 수 있습니다.</li>
+  <li>순위표가 쓰는 무료 서버에는 하루 사용량 한도가 있습니다. 한도에 닿으면 다음 오전 9시(한국 시각)까지 순위 갱신이 멈출 수 있으며, 게임이 다시 갱신되는 시각을 알려 드립니다. 그동안 깬 레벨은 없어지지 않고, 갱신이 다시 되면 반영됩니다.</li>
+</ul>
+
+<h2>2. 참여</h2>
+<ul>
+  <li>만 14세 이상이면 참여할 수 있습니다. 게임은 태어난 해와 달을 묻고, 태어난 날은 묻지 않으므로 만 14세가 되는 달의 다음 달부터 참여할 수 있게 합니다. 이 판단은 이용자 기기에서만 하며, 태어난 해와 달은 저장하거나 보내지 않습니다. 그 전에는 순위표를 보거나 신고·차단하는 것만 할 수 있고 참여할 수는 없으며, 게임이 알려 준 달(고른 해와 달에 따라 정해집니다)이 되면 참여할 수 있습니다. 만 14세 미만이 참여한 사실을 알게 되면 그 기록을 지웁니다.</li>
+  <li>처음 참여할 때 참여 카드에서 공개되는 정보를 확인하고, 세 가지에 하나씩 따로 동의합니다. 다른 이용자에게 공개하는 것, 해외 이용자에게도 공개하는 것(국외 이전), 이 규칙입니다. 미리 체크된 칸은 없고, 각 항목의 [자세히]에서 내용을 먼저 볼 수 있습니다. 동의하지 않아도 게임은 그대로 할 수 있습니다.</li>
+  <li>참여할 때 지금까지 깬 레벨 수를 한 번 가져옵니다. 아주 큰 값은 일부만 가져오거나, 운영자가 확인하거나 며칠 지켜본 뒤에야 다른 이용자에게 보일 수 있습니다.</li>
+  <li>참여한 뒤에는 레벨을 깰 때마다 깬 레벨 수가 자동으로 올라갑니다. 얼마나 자주 올릴지는 서버가 정합니다.</li>
+  <li>순위 기록은 그 휴대폰의 게임에 묶여 있습니다. 로그인이나 다른 기기로 옮기는 기능은 없습니다. 휴대폰의 Google 백업으로 게임을 복원하면 같은 기록을 이어 쓸 수 있습니다.</li>
+</ul>
+
+<h2>3. 순위표에 보이는 것</h2>
+<ul>
+  <li><strong>닉네임</strong>: 정하지 않으면 "Player-"와 공개 ID 앞 4자로 된 기본 이름(예: Player-7KQ2)으로 보입니다.</li>
+  <li><strong>국기</strong>: 휴대폰 유심의 국가로 정하고, 유심이 없으면 휴대폰의 지역 설정으로 정합니다. 참여할 때 한 번 정해지며 나라를 고를 수는 없습니다. 국기는 꾸밈일 뿐 국적이나 사는 곳을 뜻하지 않고 실제와 다를 수도 있으니, 원하지 않으면 게임에서 숨기세요. 국기는 그림이나 두 글자 국가 코드(예: KR)로 보입니다.</li>
+  <li><strong>깬 레벨 수와 순위</strong></li>
+  <li><strong>공개 ID</strong>: 순위 기록마다 무작위로 붙는 8자입니다. 내 줄에서 볼 수 있고, 신고와 차단, 이메일로 기록 삭제를 요청할 때 씁니다.</li>
+  <li>레벨에 도달한 시각이나 게임을 하는 시간은 다른 이용자에게 보이지 않습니다.</li>
+</ul>
+
+<h2>4. 닉네임 규칙</h2>
+<ul>
+  <li><strong>길이</strong>: 2~12칸입니다. 한글과 가나는 한 글자가 2칸, 그 밖의 글자와 숫자는 1칸입니다(한글만 쓰면 1~6글자).</li>
+  <li><strong>쓸 수 있는 글자</strong>: 영문 대소문자와 숫자, 한글(게임 글꼴이 그리는 2,367자. 똠, 햏처럼 드문 글자는 쓸 수 없습니다), 악센트가 있는 라틴 문자(é, ñ, ç, ơ 같은 글자), 러시아어 키릴 문자, 히라가나와 가타카나, 장음 기호(ー).</li>
+  <li><strong>함께 쓸 수 있는 글자</strong>: 라틴 문자와 숫자, 한글과 영문·숫자, 가나와 영문·숫자, 키릴 문자와 숫자끼리만 함께 쓸 수 있습니다. 비슷하게 생긴 글자로 다른 이름을 흉내 내지 못하게 키릴 문자와 영문은 섞을 수 없습니다.</li>
+  <li>글자가 적어도 하나 있어야 하고, 숫자는 4개까지만 이어 쓸 수 있습니다.</li>
+  <li><strong>쓸 수 없는 것</strong>: 띄어쓰기, 기호, 이모지, 한자, 그리스 문자, 낱자모(ㅋㅋ, ㅎㅎ 같은 것).</li>
+  <li>꾸민 글자(전각 문자, 동그라미 글자, 수학 기호 글꼴 등)는 보통 글자로 바뀝니다. 게임이 바뀐 모양을 먼저 보여 줍니다.</li>
+  <li>대소문자, 악센트, 비슷하게 생긴 글자(0과 O, 1과 l과 I, 키릴 문자와 영문, 가타카나와 히라가나 등)만 다른 이름은 같은 이름으로 봅니다. 다른 이용자가 쓰고 있는 이름은 쓸 수 없습니다.</li>
+  <li>첫 닉네임을 정한 뒤에는 하루(24시간)에 한 번 바꿀 수 있고, 지우기는 언제든 됩니다. 1시간 안에 여러 번 정하려고 하면 잠시 기다려야 다시 정할 수 있습니다.</li>
+  <li>서버가 닉네임을 비속어와 예약어 목록으로 검사합니다. 어느 낱말에 걸렸는지는 알려 드리지 않습니다.</li>
+</ul>
+
+<h2>5. 쓸 수 없는 이름</h2>
+<p>아래와 같은 닉네임은 쓸 수 없습니다. 자동 검사를 통과했더라도 운영자가 알게 되면 숨기거나 지웁니다.</p>
+<ul>
+  <li>욕설과 비속어, 그 말을 바꿔 쓴 것(철자를 바꾸거나 숫자로 대신한 것 포함)</li>
+  <li>인종, 민족, 국적, 종교, 성별, 성적 지향, 장애, 나이 등을 이유로 사람이나 집단을 깎아내리거나 혐오를 부추기는 말</li>
+  <li>성적인 말</li>
+  <li>폭력, 범죄, 자해, 불법 약물을 부추기거나 미화하는 말, 테러 단체나 증오 단체를 가리키는 말</li>
+  <li>다른 사람, 유명인, 운영자나 공식 계정을 흉내 내는 이름(운영자, 관리자, 개발자, 공식, admin, Sumigo 같은 말이 든 이름 포함)과 기본 이름처럼 보이는 이름(Player로 시작하는 이름)</li>
+  <li>실명, 전화번호, 주소, 이메일, SNS 계정처럼 자기나 다른 사람을 알아볼 수 있는 정보</li>
+  <li>건강, 종교, 정치적 견해, 성생활 같은 민감한 정보</li>
+  <li>광고나 홍보, 다른 앱이나 서비스로 이끄는 말</li>
+  <li>다른 사람의 상표, 저작물, 명예, 사생활 같은 권리를 침해하는 말</li>
+  <li>그 밖에 법령에 어긋나거나 다른 이용자를 괴롭히는 말</li>
+</ul>
+
+<h2>6. 공정한 플레이</h2>
+<ul>
+  <li>순위는 직접 게임을 해서 깬 레벨로만 겨룹니다. 기기 시간이나 저장된 값을 고치는 것, 변조한 앱, 자동으로 게임을 하는 프로그램, 서버에 직접 요청을 보내는 것, 여러 기록을 만들어 순위나 신고를 조작하는 것은 금지합니다.</li>
+  <li>레벨이 사람이 깰 수 있는 속도보다 빨리 오르면 서버는 받을 수 있는 만큼만 반영합니다.</li>
+  <li>운영자는 규칙을 어긴 것으로 보이는 기록을 확인하는 동안이나 확인한 뒤에 다른 이용자의 순위표에서 숨길 수 있으며, 이때 본인에게 따로 알리지 않을 수 있습니다.</li>
+</ul>
+
+<h2>7. 신고와 차단</h2>
+<ul>
+  <li>순위표의 줄을 누르면 신고하거나 차단할 수 있습니다. 순위표에 참여하지 않았어도 됩니다.</li>
+  <li>신고 사유는 욕설·혐오, 성적인 이름, 사칭, 개인정보, 기타 중에서 고릅니다. 직접 쓰는 칸은 없으니, 자세히 알릴 것이 있으면 이메일(14번)로 보내 주세요.</li>
+  <li>서로 다른 이용자 여러 명이 같은 닉네임을 신고하면 운영자가 확인하기 전이라도 그 닉네임을 자동으로 숨기고 기본 이름으로 보입니다. 거짓 신고로 남의 이름을 숨기지 못하게, 참여한 지 얼마 안 된 기록의 신고는 이 수에 세지 않습니다.</li>
+  <li>닉네임이 숨겨지면 순위표를 열 때 알려 드립니다. 새 닉네임을 정하면 다시 보입니다. 숨겨진 닉네임은 대소문자나 철자를 조금 바꿔도 다시 쓸 수 없습니다.</li>
+  <li>차단한 사람의 닉네임은 내 화면에서만 가려지고, 순위 자리는 그대로입니다. 차단 목록은 내 휴대폰에만 저장되고 상대에게 알려지지 않으며, 언제든 풀 수 있습니다.</li>
+</ul>
+
+<h2>8. 신고 처리</h2>
+<ul>
+  <li>운영자는 신고를 적어도 일주일에 한 번 확인합니다. 불법이 명백한 닉네임은 알게 되는 즉시 지웁니다.</li>
+  <li>확인한 뒤에는 숨긴 닉네임을 되돌리거나(문제가 없을 때), 닉네임을 지우거나, 닉네임을 바꿀 수 없게 잠그거나, 기록을 순위표에서 숨기거나, 기록을 지울 수 있습니다(10번).</li>
+  <li>신고 기록은 신고한 날부터 90일이 지나면 매달 한 번 정리할 때 지웁니다.</li>
+  <li>조치에 이의가 있으면 공개 ID와 함께 이메일로 알려 주세요. 받은 날부터 10일 안에 다시 확인해 답합니다.</li>
+</ul>
+
+<h2>9. 권리 침해 신고와 임시 조치</h2>
+<p>닉네임 때문에 사생활 침해나 명예훼손 등 권리를 침해당한 분은 「정보통신망 이용촉진 및 정보보호 등에 관한 법률」 제44조의2에 따라 그 닉네임의 삭제를 요청할 수 있습니다.</p>
+<ol>
+  <li><strong>요청</strong>: 이메일(14번)로 보내 주세요. 요청하는 분의 이름과 연락처, 대상(닉네임, 국기, 레벨, 가능하면 순위표 화면 사진), 침해된 권리와 그 이유를 적어 주세요. 대리인이 요청하면 위임받은 것을 확인할 수 있는 자료를 함께 보내 주세요.</li>
+  <li><strong>조치</strong>: 운영자는 요청을 받으면 지체 없이 그 닉네임을 지우거나, 권리 침해인지 판단하기 어렵거나 다툼이 예상되면 30일 이내의 기간 동안 닉네임을 가리는 임시 조치를 합니다.</li>
+  <li><strong>알림</strong>: 조치하면 바로, 요청한 분께는 이메일로, 닉네임을 쓴 분께는 게임에서 순위표를 열 때 알립니다.</li>
+  <li><strong>공시</strong>: 조치한 줄은 다른 이용자의 순위표에도 "(권리 침해 신고로 숨김)"으로 보여, 조치했다는 사실을 누구나 알 수 있게 합니다.</li>
+  <li><strong>이의</strong>: 닉네임을 쓴 분은 임시 조치 기간 안에 공개 ID와 함께 이메일로 이의를 낼 수 있습니다. 운영자는 양쪽의 의견을 보고 임시 조치 기간이 끝나기 전에 닉네임을 되돌리거나 지웁니다. 그사이 닉네임을 쓴 분이 새 닉네임을 정하면 새 닉네임이 보입니다.</li>
+</ol>
+
+<h2>10. 제재</h2>
+<p>규칙을 어기면 정도와 횟수에 따라 아래 조치를 합니다. 심하면 앞의 단계를 거치지 않을 수 있습니다.</p>
+<ul>
+  <li>닉네임 숨기기나 지우기(기본 이름으로 보임)</li>
+  <li>닉네임 잠그기(바꿀 수 없음)</li>
+  <li>순위표에서 숨기기(본인 화면에는 그대로 보일 수 있음)</li>
+  <li>순위 기록 지우기</li>
+</ul>
+
+<h2>11. 나가기와 기록 삭제</h2>
+<ul>
+  <li>게임의 순위표에서 언제든 나갈 수 있습니다. 점검 등으로 순위표를 잠시 멈춘 동안에도 됩니다. 나가면 서버의 내 순위 기록과 나를 대상으로 한 신고가 바로 지워지고, 몇 분 안에 순위표에서 사라집니다. 내가 낸 신고는 나와의 연결을 끊은 채 남습니다.</li>
+  <li>지운 기록은 서버의 복구용 기록에 7일 동안 남았다가 사라집니다.</li>
+  <li>12개월 동안 깬 레벨이 올라오지 않은 기록은 자동으로 지워집니다.</li>
+  <li>앱을 지우는 것만으로는 서버의 기록이 지워지지 않습니다. 앱을 지우기 전에 나가거나, 이메일(14번)로 공개 ID(모르면 닉네임, 국기, 대략의 레벨)를 알려 삭제를 요청해 주세요.</li>
+  <li>나간 뒤 다시 참여하면 새 기록으로 시작하며, 그때까지 깬 레벨을 다시 가져옵니다.</li>
+</ul>
+
+<h2>12. 순위표와 규칙의 변경</h2>
+<ul>
+  <li>운영자는 순위표의 모습과 방식을 바꾸거나, 점검이나 서버 사정으로 잠시 멈추거나, 순위표를 끝낼 수 있습니다. 순위표를 끝낼 때는 이 페이지와 게임 업데이트 안내로 미리 알리고 순위 기록을 모두 지웁니다.</li>
+  <li>이 규칙을 바꾸면 시행일과 바뀐 내용을 이 페이지에 적습니다. 이용자에게 불리하거나 중요한 변경은 시행 7일 전부터 이 페이지에 알리고, 다시 동의를 받아야 하는 변경이면 게임에서 다시 동의를 받습니다.</li>
+</ul>
+
+<h2>13. 비속어 목록의 출처</h2>
+<p>닉네임 검사에는 아래 공개 목록에서 운영자가 고르고 고친 낱말과 운영자가 직접 더한 낱말을 씁니다. 목록은 서버에만 두고 게임에는 넣지 않습니다.</p>
+<!-- 2026-11-25: Server/ranking/wordlists/out/summary.json에서 낱말이 실제로 쓰인 출처만 적었다. 목록을 바꾸면 영어 13번도 같게 고친다(docs/release/wordlist-review.md). LDNOOBW의 저작권 표시는 게시 전에 README로 다시 본다(docs/release/ranking-release.md 1장). -->
+<ul>
+  <li><a href="https://github.com/LDNOOBW/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words">List of Dirty, Naughty, Obscene, and Otherwise Bad Words</a>, © 2012–2020 Shutterstock, Inc., <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 라이선스. 독일어, 영어, 스페인어, 프랑스어, 이탈리아어, 일본어, 한국어, 포르투갈어, 러시아어, 터키어 목록을 씁니다. 운영자가 낱말을 정규화하고(소문자로 바꾸고 띄어쓰기와 악센트를 빼는 등), 일부를 빼고, 다른 목록과 합쳐 씁니다. 원 저작자는 이 목록에 대해 어떤 보증도 하지 않습니다.</li>
+  <li><a href="https://github.com/Tanat05/Korcen">Korcen</a>, © 2026 Tanat, MIT 라이선스(한국어)</li>
+  <li><a href="https://github.com/MosasoM/inappropriate-words-ja">inappropriate-words-ja</a>, © 2020 K Hashimoto, MIT 라이선스(일본어. 한자가 든 낱말은 빼고)</li>
+  <li><a href="https://github.com/blue-eyes-vn/vietnamese-offensive-words">vietnamese-offensive-words</a>, © 2023 Blue Eyes, MIT 라이선스(베트남어)</li>
+  <li><a href="https://github.com/abaron/bad-words">bad-words</a>, © 2025 abaron, MIT 라이선스(인도네시아어와 영어에서 고른 낱말과 예약어 일부)</li>
+  <li><a href="https://github.com/badursun/terlik.js">terlik.js</a>, © 2026, MIT 라이선스(터키어, 영어, 스페인어, 독일어 사전)</li>
+  <li><a href="https://github.com/LEv145/mat-words">mat-words</a>, Unlicense(러시아어)</li>
+</ul>
+
+<h2>14. 문의</h2>
+<p>TaeHoon Goo · <a href="mailto:gutaehun595@gmail.com">gutaehun595@gmail.com</a>. 신고에 덧붙일 내용, 권리 침해 신고, 조치에 대한 이의, 기록 삭제 요청을 받습니다.</p>
+
+<h2>15. 시행일</h2>
+<p>이 규칙은 2026년 12월 8일부터 적용됩니다(첫 버전).</p>
+<p>이 페이지는 GitHub Pages에 올려져 있으며, 이 페이지 자체는 쿠키나 분석 도구를 쓰지 않습니다(<a href="../privacy/#ko">개인정보 처리방침</a>).</p>
+</article>
+
+<!-- ============================================================== English ============================================================== -->
+<article id="en" lang="en">
+<h1>Sumigo Leaderboard Rules</h1>
+<p class="meta">Effective date: 8 December 2026 · Operator: TaeHoon Goo</p>
+
+<p>These rules apply to everyone who views or joins the leaderboard in the mobile game "Sumigo" (the "Game"). To join, you accept them on the Game's joining card. How we handle personal data for the leaderboard is explained in the <a href="../privacy/#en">privacy policy</a>. The <a href="#ko">Korean version</a> and this English version say the same.</p>
+
+<div class="box">
+<strong>In short</strong>
+<ul>
+  <li>The leaderboard is a free, optional feature. Only players aged 14 and over can join, and the Game stays the same if you do not.</li>
+  <li>If you join, your nickname, flag, levels cleared and rank are shown to players around the world.</li>
+  <li>Nicknames with swearing, hate, sexual content, impersonation or personal information are not allowed. Anyone can report a nickname, and we check reports and hide or remove names.</li>
+  <li>You can leave at any time in the Game, and your record is deleted.</li>
+</ul>
+</div>
+
+<h2>1. The leaderboard</h2>
+<ul>
+  <li>Players are ranked by the number of levels they have cleared. Players with the same number share a rank (for example 1, 2, 2, 4), and whoever reached it first is listed first.</li>
+  <li>It shows the top 10 and your own rank; tap your rank to see the players just above and below you.</li>
+  <li>The top 10 can be a minute or two behind, and your rank number up to a few hours behind when many players have joined.</li>
+  <li>There are no prizes or rewards. Ranks and levels cannot be exchanged for money or items.</li>
+  <li>The leaderboard is not offered in the EEA (the EU, Iceland, Liechtenstein and Norway), the UK, Switzerland, Brazil, Türkiye, Indonesia, Vietnam, Russia or India. The Game decides this from your phone's country codes, so it may appear or disappear when you travel or change SIM cards.</li>
+  <li>The free servers the leaderboard runs on have a daily limit. When it is reached, updates may stop until 00:00 UTC (9 a.m. in Korea), and the Game tells you when they will resume. The levels you clear in the meantime are not lost and are counted once updates resume.</li>
+</ul>
+
+<h2>2. Joining</h2>
+<ul>
+  <li>You can join if you are 14 or older. The Game asks for the year and month you were born and, as it does not ask for the day, lets you join from the month after the one in which you turn 14. It decides this on your device only and neither keeps nor sends the year and month. Until then you can view the leaderboard and report or block players, but cannot join; when the month the Game showed you comes (it follows from the year and month you picked), you can join. If we learn that a child under 14 has joined, we delete the record.</li>
+  <li>The first time, a joining card shows what becomes public and asks for three separate agreements, each ticked on its own: that your entry is shown to other players, that it is also shown to players abroad (a transfer abroad), and that you accept these rules. Nothing is ticked in advance, and each item has [Details] you can read first. If you do not agree, you can still play as before.</li>
+  <li>When you join, the levels you have already cleared are counted once. Very large numbers may be counted only in part, or shown to other players only after we check them or watch them for a few days.</li>
+  <li>After you join, your level count goes up automatically as you clear levels. The server decides how often the Game sends it.</li>
+  <li>Your record belongs to the Game on that phone: there is no login and no way to move it to another device. If you restore the Game from your phone's Google backup, you continue the same record.</li>
+</ul>
+
+<h2>3. What is shown</h2>
+<ul>
+  <li><strong>Nickname</strong>: if you have none, a default name made of "Player-" and the first four characters of your public ID (for example, Player-7KQ2).</li>
+  <li><strong>Flag</strong>: taken once, when you join, from your phone's SIM card, or from its region setting if there is no SIM. You cannot choose the country. The flag is decoration and says nothing about your nationality or where you live; it may be wrong, and you can hide it in the Game. It is shown as a picture or as a two-letter country code (such as KR).</li>
+  <li><strong>Levels cleared and rank</strong></li>
+  <li><strong>Public ID</strong>: 8 random characters given to each record. You can see yours on your own row; it is used to report, to block and to ask us by email to delete a record.</li>
+  <li>Other players do not see when you reached a level or when you play.</li>
+</ul>
+
+<h2>4. Nickname rules</h2>
+<ul>
+  <li><strong>Length</strong>: 2 to 12 cells. A Korean syllable or a kana counts as 2 cells; other letters and digits count as 1 (so a name of Korean syllables only has 1 to 6 of them).</li>
+  <li><strong>Allowed characters</strong>: English letters and digits; the 2,367 Korean syllables the Game's font can draw (rare ones such as 똠 or 햏 cannot be used); Latin letters with accents (such as é, ñ, ç and ơ); Russian Cyrillic letters; hiragana and katakana, and the long-vowel mark ー.</li>
+  <li><strong>Mixing</strong>: only Latin letters with digits, Korean with English letters and digits, kana with English letters and digits, or Cyrillic with digits. Cyrillic and English letters cannot be mixed, so that look-alike letters cannot imitate other names.</li>
+  <li>A nickname needs at least one letter, and may have at most 4 digits in a row.</li>
+  <li><strong>Not allowed</strong>: spaces, symbols, emoji, Chinese characters, Greek letters and single Korean consonants or vowels (such as ㅋㅋ).</li>
+  <li>Decorated letters (full-width, circled or mathematical styles) are turned into ordinary letters; the Game shows you the result first.</li>
+  <li>Names that differ only in capital letters, accents or letters that look alike (0 and O; 1, l and I; Cyrillic and English letters; katakana and hiragana) count as the same name, and you cannot take a name someone else is using.</li>
+  <li>After your first nickname, you can change it once a day (24 hours) and delete it at any time. After several tries within an hour, you have to wait a while before trying again.</li>
+  <li>Our server checks nicknames against lists of offensive and reserved words. It does not tell you which word matched.</li>
+</ul>
+
+<h2>5. Names that are not allowed</h2>
+<p>The following are not allowed. Even if a nickname passes the automatic check, we hide or remove it when we learn of it.</p>
+<ul>
+  <li>swearing and profanity, including disguised spellings and digits used in place of letters;</li>
+  <li>words that demean people or groups, or stir up hatred against them, because of race, ethnicity, nationality, religion, sex, sexual orientation, disability, age or similar traits;</li>
+  <li>sexual content;</li>
+  <li>words that encourage or glorify violence, crime, self-harm or illegal drugs, or that refer to terrorist or hate groups;</li>
+  <li>names that imitate another person, a famous person, the operator or an official account (including names with words such as admin, official, developer or Sumigo), and names that look like a default name (names that start with Player);</li>
+  <li>information that identifies you or someone else, such as a real name, phone number, address, email address or social media account;</li>
+  <li>sensitive information such as health, religion, political opinions or sex life;</li>
+  <li>advertising or promotion, or words that lead people to other apps or services;</li>
+  <li>words that infringe other people's rights, such as trademarks, copyright, reputation or privacy;</li>
+  <li>anything else that breaks the law or harasses other players.</li>
+</ul>
+
+<h2>6. Fair play</h2>
+<ul>
+  <li>Compete only with levels you clear by playing. Changing your phone's clock or the Game's saved data, using modified versions of the Game or programs that play for you, sending requests to our server directly, and making several records to manipulate ranks or reports are not allowed.</li>
+  <li>If levels go up faster than a person can clear them, the server counts only what is possible.</li>
+  <li>We may hide a record that seems to break the rules from other players' leaderboards while we check it or afterwards, and we may not tell its owner.</li>
+</ul>
+
+<h2>7. Reporting and blocking</h2>
+<ul>
+  <li>Tap a row on the leaderboard to report or block that player. You do not have to have joined.</li>
+  <li>Choose a reason: swearing or hate, sexual name, impersonation, personal information, or other. There is no free text; if you want to tell us more, email us (section 14).</li>
+  <li>When several different players report the same nickname, it is hidden automatically, even before we check it, and the default name is shown instead. To stop false reports from hiding other people's names, reports from records that joined only recently are not counted for this.</li>
+  <li>If your nickname is hidden, the Game tells you when you open the leaderboard. Choosing a new nickname makes your name visible again. A hidden nickname cannot be used again, even with other capitals or a slightly different spelling.</li>
+  <li>When you block a player, their nickname is hidden on your screen only, and their place in the ranking stays. Your block list stays on your phone, the other player is not told, and you can unblock at any time.</li>
+</ul>
+
+<h2>8. How reports are handled</h2>
+<ul>
+  <li>We check reports at least once a week, and remove a clearly illegal nickname as soon as we learn of it.</li>
+  <li>After checking, we may restore a hidden nickname (if nothing is wrong), delete a nickname, lock it so that it cannot be changed, hide the record from the leaderboard, or delete the record (section 10).</li>
+  <li>Reports are deleted in our monthly clean-up once they are 90 days old.</li>
+  <li>If you disagree with a decision, email us with your public ID. We will look again and reply within 10 days of receiving it.</li>
+</ul>
+
+<h2>9. Rights complaints and temporary measures</h2>
+<p>If a nickname infringes your rights, for example your privacy or reputation, you can ask us to delete it under Article 44-2 of Korea's Act on Promotion of Information and Communications Network Utilization and Information Protection. We follow this procedure for complaints from anywhere.</p>
+<ol>
+  <li><strong>Request</strong>: email us (section 14) with your name and contact details, the entry (nickname, flag, level and, if you can, a screenshot of the leaderboard), and which right is infringed and why. If you act for someone else, include proof that you may.</li>
+  <li><strong>Action</strong>: we delete the nickname without delay or, if it is hard to judge whether it infringes your rights or a dispute is likely, hide it temporarily for up to 30 days.</li>
+  <li><strong>Notice</strong>: right after acting, we tell you by email and tell the nickname's owner in the Game when they open the leaderboard.</li>
+  <li><strong>Public notice</strong>: the entry is marked on everyone's leaderboard as hidden after a rights complaint, so that players can see that action was taken.</li>
+  <li><strong>Objection</strong>: the nickname's owner can object by email, with their public ID, during the temporary measure. We consider both sides and restore or delete the nickname before the measure ends. If the owner chooses a new nickname in the meantime, the new one is shown.</li>
+</ol>
+
+<h2>10. Penalties</h2>
+<p>Depending on how serious a breach is and whether it is repeated, we may take the steps below. For serious breaches we may skip the earlier ones.</p>
+<ul>
+  <li>hide or delete the nickname (the default name is shown);</li>
+  <li>lock the nickname so that it cannot be changed;</li>
+  <li>hide the record from the leaderboard (its owner may still see it);</li>
+  <li>delete the record.</li>
+</ul>
+
+<h2>11. Leaving and deleting your record</h2>
+<ul>
+  <li>You can leave the leaderboard in the Game at any time, even while the leaderboard is paused. Your record and the reports about you are deleted from our server at once and disappear from the leaderboard within a few minutes. Reports you made stay, without any link to you.</li>
+  <li>Deleted records stay in the server's recovery history for 7 days and are then gone.</li>
+  <li>Records that get no new levels for 12 months are deleted automatically.</li>
+  <li>Uninstalling the Game does not delete your record. Leave first, or email us (section 14) your public ID (or, if you do not know it, your nickname, flag and roughly your level) to ask us to delete it.</li>
+  <li>If you join again after leaving, you start a new record, and the levels you have cleared by then are counted again.</li>
+</ul>
+
+<h2>12. Changes to the leaderboard and these rules</h2>
+<ul>
+  <li>We may change how the leaderboard looks or works, pause it for maintenance or because of server limits, or end it. If we end it, we will say so in advance on this page and in the Game's update notes, and delete all records.</li>
+  <li>When we change these rules, we post the change and its effective date on this page. Changes that are important or worse for you are posted at least 7 days before they apply, and if a change needs your agreement again, the Game asks for it.</li>
+</ul>
+
+<h2>13. Word-list credits</h2>
+<p>To check nicknames we use words that we selected and edited from the public lists below, together with words we added ourselves. The list is kept on our server only and is not part of the Game.</p>
+<ul>
+  <li><a href="https://github.com/LDNOOBW/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words">List of Dirty, Naughty, Obscene, and Otherwise Bad Words</a>, © 2012–2020 Shutterstock, Inc., licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. We use its German, English, Spanish, French, Italian, Japanese, Korean, Portuguese, Russian and Turkish lists. We normalised the words (lower case, without spaces or accents, among other things), removed some, and combined them with other lists. The authors give no warranties for the list.</li>
+  <li><a href="https://github.com/Tanat05/Korcen">Korcen</a>, © 2026 Tanat, MIT License (Korean)</li>
+  <li><a href="https://github.com/MosasoM/inappropriate-words-ja">inappropriate-words-ja</a>, © 2020 K Hashimoto, MIT License (Japanese, without the words that contain kanji)</li>
+  <li><a href="https://github.com/blue-eyes-vn/vietnamese-offensive-words">vietnamese-offensive-words</a>, © 2023 Blue Eyes, MIT License (Vietnamese)</li>
+  <li><a href="https://github.com/abaron/bad-words">bad-words</a>, © 2025 abaron, MIT License (selected Indonesian and English words, and some reserved names)</li>
+  <li><a href="https://github.com/badursun/terlik.js">terlik.js</a>, © 2026, MIT License (Turkish, English, Spanish and German dictionaries)</li>
+  <li><a href="https://github.com/LEv145/mat-words">mat-words</a>, the Unlicense (Russian)</li>
+</ul>
+
+<h2>14. Contact</h2>
+<p>TaeHoon Goo · <a href="mailto:gutaehun595@gmail.com">gutaehun595@gmail.com</a>, for anything to add to a report, rights complaints, objections to our decisions and requests to delete a record.</p>
+
+<h2>15. Effective date</h2>
+<p>These rules apply from 8 December 2026 (first version).</p>
+<p>This page is hosted on GitHub Pages; the page itself uses no cookies or analytics (see the <a href="../privacy/#en">privacy policy</a>).</p>
+</article>
+
+</main>
+<script>
+  // Shows one language at a time: the one in the address (#ko / #en), else the browser's (Korean or English).
+  // Without JavaScript both versions show, one after the other.
+  (function () {
+    var root = document.documentElement;
+    root.className = "js";
+    function show(lang) {
+      if (lang !== "ko" && lang !== "en") lang = (navigator.language || "").toLowerCase().indexOf("ko") === 0 ? "ko" : "en";
+      document.querySelectorAll("article").forEach(function (a) { a.classList.toggle("hidden", a.id !== lang); });
+      document.querySelectorAll("header a").forEach(function (a) { a.setAttribute("aria-current", a.dataset.lang === lang ? "true" : "false"); });
+      root.lang = lang;
+    }
+    window.addEventListener("hashchange", function () { show(location.hash.slice(1)); window.scrollTo(0, 0); });
+    show(location.hash.slice(1));
+  })();
+</script>
+</body>
+</html>
