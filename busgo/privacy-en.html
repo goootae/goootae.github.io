@@ -36,7 +36,7 @@ footer{margin-top:2.8rem;padding-top:1.2rem;border-top:1px solid var(--line);col
 
 <p class="top">Board &amp; Go! · <a href="privacy.html" lang="ko" hreflang="ko">한국어</a></p>
 <h1>Board &amp; Go! Privacy Policy</h1>
-<p class="meta">Effective date: 2026-11-30</p>
+<p class="meta">Effective date: 2026-12-11 (posted on 2026-12-04)</p>
 
 <p class="note">This is an English translation of the Korean privacy policy (<a href="privacy.html" lang="ko" hreflang="ko">개인정보 처리방침</a>). If the two versions differ, the Korean version applies.</p>
 
@@ -51,7 +51,8 @@ footer{margin-top:2.8rem;padding-top:1.2rem;border-top:1px solid var(--line);col
 <li>Rewarded ads are shown by Google AdMob. For these ads, Google itself collects information such as the advertising ID.</li>
 <li>You can delete or reset the advertising ID in your phone’s settings.</li>
 <li>To make the game better, it sends play statistics (which levels you start, win or get stuck on, how you use helpers and bus stops, and so on) to Google Analytics for Firebase. They carry no name, email address or advertising ID, only a random app ID. You can switch them off at any time in the game’s Settings &gt; Play statistics. They are not sent in the European Economic Area (the EU, Iceland, Liechtenstein and Norway), the United Kingdom, Switzerland, Brazil, Türkiye, Indonesia, Vietnam, Russia or India (section 1).</li>
-<li>The only personal information the developer receives is the email you send and the play statistics above.</li>
+<li>To change game settings such as the attendance rewards without an app update, the game gets its settings from Firebase Remote Config when it starts. This sends Google a Firebase installation ID (a random identifier) and information such as the app version and language. It is not done in the countries where play statistics are not sent (section 1).</li>
+<li>The only personal information the developer receives is the email you send and the play statistics above. What goes to Google when the game gets its settings is used only to send them, and the developer cannot see who got them.</li>
 </ul>
 </section>
 
@@ -113,6 +114,25 @@ footer{margin-top:2.8rem;padding-top:1.2rem;border-top:1px solid var(--line);col
 <dd>14 months from when they are collected; then they are deleted automatically (section 5).</dd>
 <dt>How to switch them off</dt>
 <dd>Switch off Settings &gt; Play statistics in the game. Sending stops at once, the statistics kept on your phone are deleted and the app instance ID is reset, so if you switch them on again you start under a new ID. The Firebase installation ID stays until you clear the app’s data or uninstall it. You can play the game just the same with them off.</dd>
+</dl>
+
+<h3>Game settings (Firebase Remote Config)</h3>
+<p>To change game settings such as the attendance rewards and their days without an app update, the game gets its settings from Google’s Firebase Remote Config when it starts (at most once an hour). Google LLC processes this on the developer’s behalf (section 4).</p>
+<dl>
+<dt>What is sent</dt>
+<dd>The Firebase installation ID (a random identifier created when the app is installed), the app’s Firebase app ID and package name, the app version, the operating system version, the language, and the country and time zone settings. With play statistics on, their user properties (level band, build type) and the time of the first open may go with them.</dd>
+<dt>What is not sent</dt>
+<dd>Your name, email address, advertising ID, any account ID, or your game records.</dd>
+<dt>How it is sent</dt>
+<dd>Encrypted (TLS) when the game starts. The settings received are kept on your phone and used when there is no internet connection.</dd>
+<dt>Where it is not done</dt>
+<dd>In the countries where play statistics are not sent (decided the same way, see above), the game does not get settings and uses the ones built into the app.</dd>
+<dt>Legal basis</dt>
+<dd>Personal Information Protection Act of Korea, Article 15(1)(6) (the developer’s legitimate interest). Only a random ID is used, and only to send the settings.</dd>
+<dt>Retention</dt>
+<dd>Firebase keeps the Firebase installation ID until the developer asks for it to be deleted, and then deletes it within 180 days. Clearing the app’s data or uninstalling it removes the ID and the settings from your phone.</dd>
+<dt>How to switch it off</dt>
+<dd>It is separate from Settings &gt; Play statistics. It is part of how the game works (the attendance rewards), so there is no switch for it. Once the app is uninstalled, nothing more is fetched.</dd>
 </dl>
 
 <h3>What the developer sees in Google Play and AdMob</h3>
@@ -189,11 +209,12 @@ In <a href="https://myadcenter.google.com/">My Ad Center</a> you can see and cha
 <p>The play statistics (section 1) are Google making the developer’s own statistics on the developer’s behalf, so they are described apart from this section. While they are on, how rewarded ads ended is recorded in them too.</p>
 
 <h2 id="provide">4. Provision to third parties and outsourcing</h2>
-<p>The developer does not provide the personal information it receives to any other person or company, and does not sell it. The collection, storage and analysis of the play statistics is entrusted (outsourced) to Google LLC (Google Analytics for Firebase), under the Google Ads Data Processing Terms. Google’s own subprocessors are listed in the <a href="https://business.safety.google/adssubprocessors/">list of subprocessors for Google’s advertising and measurement services</a>.</p>
+<p>The developer does not provide the personal information it receives to any other person or company, and does not sell it. The collection, storage and analysis of the play statistics is entrusted (outsourced) to Google LLC (Google Analytics for Firebase), under the Google Ads Data Processing Terms. Google’s own subprocessors are listed in the <a href="https://business.safety.google/adssubprocessors/">list of subprocessors for Google’s advertising and measurement services</a>. Sending the game settings is entrusted to Google LLC (Firebase Remote Config), under the Firebase Data Processing and Security Terms.</p>
 <p>However, the information received is stored in the services the developer uses, listed below. The servers of these services may be outside Korea.</p>
 <ul>
 <li>Question emails: the email service the developer uses (Gmail, Google LLC, United States)</li>
 <li>Play statistics: Google Analytics for Firebase (Google LLC, United States)</li>
+<li>Game settings: Firebase Remote Config (Google LLC, United States)</li>
 </ul>
 <p>The information that Google’s advertising tool in the app collects directly is not provided by the developer. It is described separately in section 3, “Third-party collection of behavioral information”.</p>
 
@@ -213,6 +234,24 @@ In <a href="https://myadcenter.google.com/">My Ad Center</a> you can see and cha
 <dd>Personal Information Protection Act of Korea, Article 28-8(1)(3)(a): processing and storage abroad entrusted to carry out the contract, disclosed in this policy</dd>
 <dt>How to refuse, and what happens</dt>
 <dd>Switch off Settings &gt; Play statistics in the game, and the transfer stops (section 1). You can play the game just the same.</dd>
+</dl>
+
+<h3>Transfer of the game settings’ information abroad</h3>
+<dl>
+<dt>What is transferred</dt>
+<dd>What is sent for the game settings, described in section 1</dd>
+<dt>Countries</dt>
+<dd>The United States and the other countries where Google has data centers (<a href="https://www.google.com/about/datacenters/locations/">Google data center locations</a>)</dd>
+<dt>When and how</dt>
+<dd>When the game starts (at most once an hour), encrypted (TLS); never from the countries listed in section 1.</dd>
+<dt>Recipient</dt>
+<dd>Google LLC (1600 Amphitheatre Parkway, Mountain View, CA 94043, USA). Its domestic representative in Korea: Google Korea LLC <span lang="ko">(구글코리아 유한회사)</span>, +82-2-722-7778, data-access-requests@google.com</dd>
+<dt>Purpose and retention</dt>
+<dd>The purposes of the game settings in section 1; until the developer asks for deletion, then deleted within 180 days (section 1)</dd>
+<dt>Legal basis</dt>
+<dd>Personal Information Protection Act of Korea, Article 28-8(1)(3)(a): processing and storage abroad entrusted to carry out the contract, disclosed in this policy</dd>
+<dt>How to refuse, and what happens</dt>
+<dd>There is no switch for it. Uninstalling the app stops the transfer.</dd>
 </dl>
 
 <h2 id="destroy">5. How personal information is destroyed</h2>
@@ -263,7 +302,7 @@ In <a href="https://myadcenter.google.com/">My Ad Center</a> you can see and cha
 </ul>
 
 <h2 id="auto">9. Automatic collection tools (cookies and similar)</h2>
-<p>The developer does not use cookies in the game or on this website. The Firebase SDK (Google Analytics) in the game, for the play statistics, stores an app instance ID and a Firebase installation ID on your phone and collects game events to send (section 1). It is set up never to collect the advertising ID, and it stops when you switch off Settings &gt; Play statistics. Google’s advertising tool (SDK) in the game also collects information automatically. What it collects, and how to refuse it, are described in section 3.</p>
+<p>The developer does not use cookies in the game or on this website. The Firebase SDK (Google Analytics) in the game, for the play statistics, stores an app instance ID and a Firebase installation ID on your phone and collects game events to send (section 1). It is set up never to collect the advertising ID, and it stops when you switch off Settings &gt; Play statistics. Firebase Remote Config, which gets the game settings, uses the same Firebase installation ID and stores the settings received on your phone (section 1). Google’s advertising tool (SDK) in the game also collects information automatically. What it collects, and how to refuse it, are described in section 3.</p>
 
 <h2 id="officer">10. Privacy officer</h2>
 <dl>
@@ -284,7 +323,7 @@ In <a href="https://myadcenter.google.com/">My Ad Center</a> you can see and cha
 
 <h2 id="changes">12. Changes to this policy</h2>
 <ul>
-<li>This policy takes effect on 2026-11-30.</li>
+<li>This policy takes effect on 2026-12-11. Until the day before, the 2026-11-30 policy applies. It is the same, except that it has no “game settings (Firebase Remote Config)” in sections 1, 4 and 9.</li>
 <li>If it changes, the changes and their effective date will be posted on this page at least 7 days before they take effect. Changes that matter for your rights will be posted at least 30 days before.</li>
 <li>You can read this policy at any time on this website (https://goootae.github.io/busgo/privacy-en.html) and from “Privacy policy” in the game’s settings.</li>
 </ul>
@@ -292,6 +331,7 @@ In <a href="https://myadcenter.google.com/">My Ad Center</a> you can see and cha
 <ul>
 <li>2026-11-30: first version</li>
 <li>2026-12-03: the game’s Korean name changed from <span lang="ko">버스 출발!</span> to <span lang="ko">보드앤고</span>. The personal information handled, and how, is the same.</li>
+<li>2026-12-11: adds Firebase Remote Config, which gets the attendance rewards’ game settings (sections 1, 4 and 9). Posted on this page on 2026-12-04.</li>
 </ul>
 
 <footer>
